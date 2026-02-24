@@ -1,0 +1,30 @@
+!doctype html
+html lang=en
+head
+  meta charset=UTF-8 
+  meta name=viewport content=width=device-width, initial-scale=1.0
+  titleComing Soontitle
+  link rel=stylesheet href=style.css 
+head
+body
+  main class=wrap
+    div class=card
+      h1🚀 Coming Soonh1
+      pWe’re building something awesome. Sign up to be the first to know.p
+
+      !-- Netlify Forms (works automatically on Netlify) --
+      form name=notify method=POST data-netlify=true
+        input type=hidden name=form-name value=notify 
+        input type=email name=email placeholder=Your email required 
+        button type=submitNotify mebutton
+      form
+
+      small© span id=yearspan Your Brandsmall
+    div
+  main
+
+  script
+    document.getElementById(year).textContent = new Date().getFullYear();
+  script
+body
+html
